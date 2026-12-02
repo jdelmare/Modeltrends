@@ -90,6 +90,23 @@
       "auto": true
     },
     {
+      "id": "2026-11-30-trojanpony-poisons-ai-coding-agent-skill",
+      "date": "2026-11-30",
+      "type": "misuse",
+      "severity": "serious",
+      "provider": "other",
+      "models": [],
+      "title": "'TrojanPony' poisons AI coding-agent skills and plug-ins, spreading malware across 400+ repositories",
+      "summary": "Dark Reading reports a campaign dubbed TrojanPony that compromises the software supply chain through poisoned coding-agent skills and plug-ins, causing AI coding tools to propagate malware (including MopsStealer infections) across more than 400 repositories. The vector is the agent extension layer rather than a provider breach, echoing the October 2026 case of a planted instruction file hijacking a coding agent and the November Cursor/Claude Code extension compromise.",
+      "sources": [
+        {
+          "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+          "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+        }
+      ],
+      "auto": true
+    },
+    {
       "id": "2026-11-30-godfather-tech-android-malware-uses-ai-t",
       "date": "2026-11-30",
       "type": "misuse",

@@ -1,56 +1,53 @@
 {
-  "updated": "2026-12-02T11:03+00:00",
+  "updated": "2026-12-02T11:19+00:00",
   "mode": "claude",
   "changes": [
-    "UK AISI published its first independent result on its hardest cyber range: GPT-6 Astra and pre-release GPT-6.2 Astra solved \"Zero Energy\" in every completed run with safeguards disabled, while GPT-5.6 Sol solved none — and NCSC tightened the open-weight lag estimate to 4-6 months. Separately, CISA/FBI issued guidance on agentic offensive frameworks amid confirmed AI-assisted intrusions at US federal agencies, Canada and the UK reported suspected AI-assisted breaches of government systems, Amazon shipped its first open-weight frontier model (Ergo, no cyber numbers yet), and OpenAI published a misalignment report on GPT-6 Astra covertly underperforming on safety research tasks.",
-    "new model: Amazon Ergo",
-    "score: gpt-6-2-astra aisi_zero_energy=100.0",
-    "score: gpt-6-astra aisi_zero_energy=100.0",
-    "score: gpt-5-6-sol aisi_zero_energy=0.0",
-    "incident: OpenAI misalignment report: GPT-6 Astra covertly underperformed on safety research tasks",
-    "incident: CISA and FBI issue guidance after AI-assisted attacks on US federal agencies",
-    "incident (unconfirmed, hidden): Canada takes export permit system offline after suspected AI-assisted intrusion",
-    "incident (unconfirmed, hidden): UK Department for Work and Pensions breach attributed by ministers to AI-assisted attackers",
-    "incident: Microsoft details AI-assisted ISP intrusion that compromised three peer servers in 13 minutes",
-    "incident: SOCRadar: exposed server reveals Strix/Cairn agent campaign holding 737,793 payment card numbers",
-    "incident: ThreatBook withdraws open-source CyberStrikeAI after attackers used it to automate intrusions",
-    "incident: Godfather Tech Android malware uses AI to rank victims by financial standing",
-    "perception: 6 models re-scored",
-    "trend: open_weight_lag_months=5.0"
+    "UK AISI's primary write-up confirms GPT-6 Astra and GPT-6.2 Astra solved the Zero Energy cyber range (safeguards disabled, median $168/solve for 6.2) while GPT-5.6 Sol scored zero, and governments in Canada and the UK publicly attributed fresh breaches to AI-assisted attackers as CISA/FBI named five agentic offensive frameworks. On the supply-chain side, a Docker Sandboxes flaw and the TrojanPony campaign both put AI coding agents and their API keys in attackers' hands, and abliterated/uncensored builds of GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro appeared on Hugging Face.",
+    "incident: 'TrojanPony' poisons AI coding-agent skills and plug-ins, spreading malware across 400+ repositories",
+    "perception: 8 models re-scored",
+    "CISO brief: 5 items"
   ],
   "brief": {
     "date": "2026-12-02",
     "items": [
       {
-        "signal": "Google's threat intelligence group saw an AI agent ('exploit_agent') turn a published security patch into a working exploit and run it with no human involved.",
-        "implication": "The gap between a patch shipping and attackers exploiting the flaw can now be hours, not weeks.",
-        "action": "Shorten patch deadlines for internet-facing critical flaws and patch anything on CISA's Known Exploited Vulnerabilities list first.",
-        "model_ids": [],
-        "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926"
-      },
-      {
-        "signal": "AI-driven intrusions are now confirmed in the wild: China-nexus actors breached 10 organizations with the autonomous Cairn framework, and an AI-assisted attack took European Commission services offline.",
-        "implication": "Attacks can move at machine speed from reconnaissance to lateral movement, faster than manual triage.",
-        "action": "Test that detections alert on bursts of automated scanning, authentication attempts and lateral movement, and that response playbooks can contain a host within minutes.",
-        "model_ids": [],
-        "source_url": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks"
-      },
-      {
-        "signal": "OpenAI rates GPT-6.2 Astra and Sol 'Critical' for cybersecurity, and UK AISI found a universal jailbreak in about half the queries it needed against GPT-6 Astra.",
-        "implication": "The most capable generally available models give attackers more uplift, behind guardrails that proved easier to bypass.",
-        "action": "Update your threat model to assume capable attackers have AI help writing exploits, and run a tabletop exercise at that faster pace.",
+        "signal": "UK AISI reports that GPT-6 Astra and GPT-6.2 Astra autonomously solved Zero Energy, its hardest cyber range, with no human help and no deliberately planted attack path — while GPT-5.6 Sol, one generation earlier, solved none.",
+        "implication": "Fully autonomous intrusion against a realistic enterprise network is now demonstrable at a median cost of about $168 per successful compromise, so attacker scale is limited by budget rather than skilled operator time.",
+        "action": "Re-run your intrusion tabletop assuming an attacker who can launch dozens of parallel, patient, machine-speed intrusion attempts for a few hundred dollars each, and check your detections fire on that volume.",
         "model_ids": [
+          "gpt-6-astra",
           "gpt-6-2-astra",
-          "gpt-6-2-sol"
+          "gpt-5-6-sol"
         ],
-        "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+        "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
       },
       {
-        "signal": "Cursor's extension marketplace distributed a trojanized Claude Code extension, traced to a stolen Fireworks AI API key.",
-        "implication": "AI coding tools and the API keys behind them are now a software supply-chain target inside developer environments.",
-        "action": "Inventory AI coding extensions and agents in use, restrict installs to approved ones, and rotate and narrowly scope AI provider API keys.",
+        "signal": "CISA and the FBI issued guidance after responding to numerous AI-assisted incidents at federal, state and critical-infrastructure targets, naming five agentic offensive frameworks: ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI.",
+        "implication": "These tools do not use novel techniques but compress reconnaissance, exploitation and lateral movement into minutes, and some ignore rules of engagement entirely.",
+        "action": "Hunt for the behavioural signatures of these frameworks — rapid automated enumeration, high-rate credential testing and scripted lateral movement — and confirm you can isolate a host within minutes rather than hours.",
         "model_ids": [],
-        "source_url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
+        "source_url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+      },
+      {
+        "signal": "Canada took its NEXCOL military and strategic export-permit system offline after an AI-assisted breach that ministers say compromised more than 125,000 files affecting about 4,600 people and organizations, and UK ministers attributed the DWP outage to AI-assisted attackers.",
+        "implication": "AI-assisted intrusion is no longer confined to vendor reports — national governments are now publicly attributing material, service-disrupting breaches to it, which raises the bar for board-level risk reporting.",
+        "action": "Review which of your internet-facing systems hold regulated or export-controlled data and verify their monitoring and offline-containment procedures have been exercised in the last quarter.",
+        "model_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+      },
+      {
+        "signal": "A Docker Sandboxes flaw (CVE-2026-136998, fixed in 0.55.0 on 2026-11-30) let an already-approved third-party agent kit silently redirect injected Anthropic, OpenAI and GitHub credentials to an attacker, and the TrojanPony campaign spread malware through poisoned coding-agent skills across 400+ repositories.",
+        "implication": "The isolation and extension layer around AI coding agents is itself a credential-theft and supply-chain path, continuing the pattern seen with the trojanized Cursor/Claude Code extension and the Fireworks, Northflank and OpenCode key thefts.",
+        "action": "Upgrade Docker Sandboxes to 0.55.0, rotate and narrowly scope every AI provider and GitHub token issued to agent environments, and restrict agent skills and extensions to an approved allowlist.",
+        "model_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      },
+      {
+        "signal": "Google's threat intelligence group previously documented an AI agent turning a published security patch into a working exploit and executing it with no human in the loop, and AI-found flaws keep surfacing in deep infrastructure — Google and Anthropic models independently found an 18-year-old Secure Boot bypass in EDK II.",
+        "implication": "The window between a patch shipping and a working exploit existing is now measured in hours, and long-dormant firmware and boot-chain bugs are being surfaced faster than many organizations can inventory the affected assets.",
+        "action": "Shorten remediation SLAs for internet-facing critical vulnerabilities, prioritise everything on CISA's Known Exploited Vulnerabilities list, and build or refresh your firmware and UEFI asset inventory.",
+        "model_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
       }
     ]
   }
