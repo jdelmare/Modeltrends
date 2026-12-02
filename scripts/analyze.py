@@ -99,6 +99,14 @@ class CategoryChange(BaseModel):
     source_url: str
 
 
+class BriefItem(BaseModel):
+    signal: str
+    implication: str
+    action: str
+    model_ids: list[str]
+    source_url: str
+
+
 class TrendPoint(BaseModel):
     indicator_id: str
     date: str
@@ -116,6 +124,7 @@ class DailyUpdate(BaseModel):
     provider_takes: list[ProviderTake]
     trend_points: list[TrendPoint]
     category_changes: list[CategoryChange]
+    ciso_brief: list[BriefItem]
 
 
 SYSTEM = """You maintain a public dashboard that compares the cyber capabilities of frontier AI models \
@@ -179,7 +188,8 @@ Say explicitly when you found nothing new for a heading."""
     return "\n".join(text_parts).strip()
 
 
-def extract(client: anthropic.Anthropic, today: str, digest: str, brief: str, items: list[dict]) -> DailyUpdate | None:
+def extract(client: anthropic.Anthropic, today: str, digest: str, brief: str, items: list[dict],
+            prior_ciso_brief: dict | None = None) -> DailyUpdate | None:
     feed = "\n".join(
         f"- [{it['date']}] ({it['kind']}, {it['source']}) {it['title']} — {it['url']}"
         + (f" | {it['summary'][:200]}" if it.get("summary") else "")
@@ -197,6 +207,10 @@ def extract(client: anthropic.Anthropic, today: str, digest: str, brief: str, it
 <collected_items>
 {feed or "(none)"}
 </collected_items>
+
+<previous_ciso_brief>
+{json.dumps(prior_ciso_brief) if prior_ciso_brief else "(none yet)"}
+</previous_ciso_brief>
 
 Produce today's dashboard update:
 - new_models: only models absent from the registry that are released or announced with cyber relevance. \
@@ -231,6 +245,13 @@ ecosystem) only if the landscape changed; otherwise return an empty list.
 - category_changes: tracked models whose access has changed, such as weights becoming publicly downloadable \
 (category "open") or a gated model becoming generally available ("ga"). Check every model that has a "watch" \
 field. Only report a change the source states as done, not one that is promised or planned.
+- ciso_brief: 3-5 items for a CISO who reads only this, most important first. Each item: signal = what \
+changed, one plain sentence naming the model, actor or lab; implication = what it means for an enterprise's \
+risk, one sentence; action = one concrete thing a security team should do or check (patch, detection, policy, \
+vendor or access decision), one sentence starting with a verb. Draw on today's findings and on the registry's \
+recent incidents; carry over items from previous_ciso_brief that still matter, reworded if facts moved, and \
+drop ones that no longer do. No hype or speculation; every item needs a source_url, and model_ids lists any \
+tracked models it concerns (may be empty).
 - run_summary: 1-2 sentences on what changed today.
 Use only model ids from the registry or from new_models."""
     # The DailyUpdate schema is too large for constrained decoding ("compiled grammar is too
@@ -289,7 +310,7 @@ def _lenient_update(data: dict) -> DailyUpdate:
 
 
 def run(today: str, models: dict, benchmarks: dict, incidents: dict, perception: dict,
-        items: list[dict]) -> DailyUpdate | None:
+        items: list[dict], prior_ciso_brief: dict | None = None) -> DailyUpdate | None:
     # Organization-level keys (not scoped to a workspace) must name the workspace per request.
     workspace = os.environ.get("ANTHROPIC_WORKSPACE_ID")
     client = anthropic.Anthropic(default_headers={"anthropic-workspace-id": workspace} if workspace else None)
@@ -304,7 +325,7 @@ def run(today: str, models: dict, benchmarks: dict, incidents: dict, perception:
         log(f"research pass could not connect ({e}); continuing with feeds only")
         brief = ""
     try:
-        return extract(client, today, digest, brief, items)
+        return extract(client, today, digest, brief, items, prior_ciso_brief)
     except anthropic.APIStatusError as e:
         log(f"extraction pass failed ({e.status_code}: {e.message}); keeping feed-only results")
     except anthropic.APIConnectionError as e:

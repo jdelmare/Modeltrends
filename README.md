@@ -21,7 +21,7 @@ A dashboard, updated every Monday, Wednesday and Friday, comparing the cyber cap
 1. **Collects** recent items from the security press, lab blogs, podcasts, arXiv, Hacker News, Reddit, Bluesky and Hugging Face. The source list is in `scripts/sources.json`. It counts how often each tracked model is mentioned, which gives the **buzz** figure.
 2. **Analyzes** the items with Claude (`scripts/analyze.py`), which runs in two passes:
    - A web-search research pass looks for new models, benchmark results, incidents and commentary the feeds missed.
-   - A structured-output pass turns the findings into validated updates: new models, scores, incidents, re-scored perception and headlines.
+   - A structured-output pass turns the findings into validated updates: new models, scores, incidents, re-scored perception, headlines and the 3–5 item CISO brief shown at the top of the page.
 3. **Merges and snapshots.** It adds the updates to `data/*.json` and appends today's numbers to `data/history.json`, which drives the trend lines. It then commits the data and deploys the site to GitHub Pages.
 
 Anything the pipeline adds by itself carries an `auto` badge until a person reviews it. To review, edit the JSON and remove the `auto` / `auto_added` field. Perception scores are smoothed day to day, and URLs are validated before anything is merged.
