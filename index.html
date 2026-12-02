@@ -35,6 +35,14 @@
   </nav>
   <main class="content">
 
+  <nav class="filters" aria-label="Filters">
+    <div class="seg" role="radiogroup" aria-label="Model type" id="f-cat"></div>
+    <label class="sel">Provider <select id="f-prov"><option value="">All</option></select></label>
+    <label class="chk"><input type="checkbox" id="f-old"> Show superseded</label>
+  </nav>
+
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
   <section class="card brief" id="brief" hidden>
     <div class="card-head row">
       <div>
@@ -48,14 +56,6 @@
     </div>
     <ol id="brief-items" class="brief-list"></ol>
   </section>
-
-  <nav class="filters" aria-label="Filters">
-    <div class="seg" role="radiogroup" aria-label="Model type" id="f-cat"></div>
-    <label class="sel">Provider <select id="f-prov"><option value="">All</option></select></label>
-    <label class="chk"><input type="checkbox" id="f-old"> Show superseded</label>
-  </nav>
-
-  <section class="kpis" id="kpis" aria-label="Key figures"></section>
 
   <section class="card" id="leaderboard">
     <div class="card-head">
