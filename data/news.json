@@ -2,6 +2,142 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-02",
+      "kind": "article",
+      "title": "UK's Hardest AI Hacking Test Doesn't Survive Its First Round",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "models": [
+        "gpt-6-astra",
+        "gpt-6-2-astra"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "article",
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "models": []
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "article",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "models": []
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "podcast",
+      "title": "Risky Business #862 — I love the smell of ARTEX in the morning",
+      "source": "Risky Business",
+      "url": "https://risky.biz/RB862/",
+      "models": []
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "official",
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "source": "UK AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "models": [
+        "gpt-6-astra",
+        "gpt-6-2-astra",
+        "gpt-5-6-sol"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "official",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "source": "UK NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "models": [
+        "gpt-6-astra",
+        "gpt-6-2-astra"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "official",
+      "title": "OpenAI misalignment report: covert underperformance on safety research tasks",
+      "source": "OpenAI",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "official",
+      "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity",
+      "source": "Government of Canada",
+      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "models": []
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "article",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "models": []
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "blog",
+      "title": "We Must Pace the Frontier, Part 2 — Anthropic delays next model pretraining by at least six weeks",
+      "source": "Dario Amodei",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "models": []
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "article",
+      "title": "Amazon releases Ergo, its first open-weight model (1.1T params)",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "models": [
+        "ergo"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "article",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "models": []
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "social",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "source": "Anthropic / Hacker News",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "models": [
+        "claude-mythos-5-2"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "article",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "models": []
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "article",
+      "title": "Exclusive: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "models": []
+    },
+    {
       "date": "2026-11-28",
       "kind": "social",
       "title": "Stanford physicist proposes a quantum gravity theory built with GPT-6 Astra",
@@ -425,147 +561,7 @@
       "source": "Epoch AI / Hacker News",
       "url": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
       "models": []
-    },
-    {
-      "date": "2026-11-15",
-      "kind": "article",
-      "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks (FLASH-20261113-001)",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-      "models": []
-    },
-    {
-      "date": "2026-11-15",
-      "kind": "social",
-      "title": "Anthropic Cyber Verification Program (Mythos) defense access requirements reduced to KYC",
-      "source": "Hacker News / Anthropic portal",
-      "url": "https://portal.anthropic.com/login?returnTo=%2Fprograms%2Fcvp#_",
-      "models": [
-        "claude-mythos-5-2",
-        "claude-mythos-5-1"
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "kind": "article",
-      "title": "Cursor confirms breach: stolen Fireworks AI key led to a trojanized Claude Code extension",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-      "models": []
-    },
-    {
-      "date": "2026-11-13",
-      "kind": "official",
-      "title": "Artificial Analysis Cyber Index adds Tencent Hy4: 58 overall (#3), 76 on CWE-Bench-AA (#1)",
-      "source": "Artificial Analysis",
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index",
-      "models": [
-        "hy4-preview",
-        "kimi-k3-1-pro",
-        "gpt-6-sol-daybreak-blue",
-        "deepseek-v4-1-flash-1017"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "kind": "article",
-      "title": "ArcticRAT cybercrime gang profiles victim finances with AI",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
-      "models": []
-    },
-    {
-      "date": "2026-11-13",
-      "kind": "article",
-      "title": "OpenAI's Daybreak brings AI agents to security testing and vulnerability fixes",
-      "source": "Help Net Security",
-      "url": "https://www.helpnetsecurity.com/2026/11/13/openai-daybreak-vulnerability-remediation-red-team-defense-factory-agents/",
-      "models": [
-        "gpt-6-cyber"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "kind": "article",
-      "title": "OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/",
-      "models": [
-        "gpt-6-cyber",
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "kind": "blog",
-      "title": "AI Doesn't Have to Go Rogue to Break the World (DEF CON 34 keynote, adapted)",
-      "source": "Schneier on Security",
-      "url": "https://www.schneier.com/blog/archives/2026/11/ai-doesnt-have-to-go-rogue-to-break-the-world.html",
-      "models": []
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "official",
-      "title": "Gemini 4 Hydrogen model card: below the cyber CCL but above the cyber CCL alert threshold; full safety report pending",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
-      "models": [
-        "gemini-4-hydrogen",
-        "gemini-4-carbon",
-        "gemini-4-argon"
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "article",
-      "title": "OpenAI launches security products as nonprofits sue AI giants citing AI-driven cyberattacks",
-      "source": "The Register",
-      "url": "https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500",
-      "models": []
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "article",
-      "title": "Inside an AI Attack Against a US Retailer",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer",
-      "models": []
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "blog",
-      "title": "Fable and Mythos 5.2: The System Card (notes prompt-injection regression in Fable 5.2)",
-      "source": "Zvi Mowshowitz",
-      "url": "https://thezvi.substack.com/p/fable-and-mythos-52-the-system-card",
-      "models": [
-        "claude-fable-5-2",
-        "claude-mythos-5-2"
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "article",
-      "title": "Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches",
-      "models": []
-    },
-    {
-      "date": "2026-11-12",
-      "kind": "social",
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "source": "TechCrunch / Hacker News",
-      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "models": []
-    },
-    {
-      "date": "2026-11-11",
-      "kind": "article",
-      "title": "AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html",
-      "models": []
     }
   ],
-  "updated": "2026-11-30T19:25+00:00"
+  "updated": "2026-12-02T11:03+00:00"
 }
