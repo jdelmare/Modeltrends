@@ -1,5 +1,41 @@
 {
   "updated": "2026-11-30T19:25+00:00",
   "mode": "feeds",
-  "changes": []
+  "changes": [],
+  "brief": {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "signal": "Google's threat intelligence group saw an AI agent ('exploit_agent') turn a published security patch into a working exploit and run it with no human involved.",
+        "implication": "The gap between a patch shipping and attackers exploiting the flaw can now be hours, not weeks.",
+        "action": "Shorten patch deadlines for internet-facing critical flaws and patch anything on CISA's Known Exploited Vulnerabilities list first.",
+        "model_ids": [],
+        "source_url": "https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926"
+      },
+      {
+        "signal": "AI-driven intrusions are now confirmed in the wild: China-nexus actors breached 10 organizations with the autonomous Cairn framework, and an AI-assisted attack took European Commission services offline.",
+        "implication": "Attacks can move at machine speed from reconnaissance to lateral movement, faster than manual triage.",
+        "action": "Test that detections alert on bursts of automated scanning, authentication attempts and lateral movement, and that response playbooks can contain a host within minutes.",
+        "model_ids": [],
+        "source_url": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks"
+      },
+      {
+        "signal": "OpenAI rates GPT-6.2 Astra and Sol 'Critical' for cybersecurity, and UK AISI found a universal jailbreak in about half the queries it needed against GPT-6 Astra.",
+        "implication": "The most capable generally available models give attackers more uplift, behind guardrails that proved easier to bypass.",
+        "action": "Update your threat model to assume capable attackers have AI help writing exploits, and run a tabletop exercise at that faster pace.",
+        "model_ids": [
+          "gpt-6-2-astra",
+          "gpt-6-2-sol"
+        ],
+        "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+      },
+      {
+        "signal": "Cursor's extension marketplace distributed a trojanized Claude Code extension, traced to a stolen Fireworks AI API key.",
+        "implication": "AI coding tools and the API keys behind them are now a software supply-chain target inside developer environments.",
+        "action": "Inventory AI coding extensions and agents in use, restrict installs to approved ones, and rotate and narrowly scope AI provider API keys.",
+        "model_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
+      }
+    ]
+  }
 }

@@ -24,6 +24,7 @@
   <nav class="sidenav" aria-label="Sections">
     <p class="nav-label">On this page</p>
     <ul>
+      <li id="nav-brief"><a href="#brief">CISO brief</a></li>
       <li><a href="#leaderboard">Leaderboard</a></li>
       <li><a href="#over-time">Capability &amp; incidents over time</a></li>
       <li><a href="#incidents-list">Breakouts &amp; misuse</a></li>
@@ -33,6 +34,20 @@
     </ul>
   </nav>
   <main class="content">
+
+  <section class="card brief" id="brief" hidden>
+    <div class="card-head row">
+      <div>
+        <h2>CISO brief</h2>
+        <p class="muted small" id="brief-meta"></p>
+      </div>
+      <div class="brief-actions">
+        <button id="brief-copy" class="ghost" type="button">Copy</button>
+        <a id="brief-email" class="ghost btn">Email</a>
+      </div>
+    </div>
+    <ol id="brief-items" class="brief-list"></ol>
+  </section>
 
   <nav class="filters" aria-label="Filters">
     <div class="seg" role="radiogroup" aria-label="Model type" id="f-cat"></div>

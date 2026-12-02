@@ -227,6 +227,8 @@ def main() -> None:
     models, benchmarks, incidents = load("models.json"), load("benchmarks.json"), load("incidents.json")
     perception, news, trends = load("perception.json"), load("news.json"), load("trends.json")
     changes: list[str] = []
+    # The CISO brief is rewritten only when Claude runs; feeds-only runs keep the last one.
+    ciso_brief = load("meta.json").get("brief")
     buzz: Counter | None = None
     mode = "offline"
 
@@ -243,11 +245,17 @@ def main() -> None:
 
         if os.environ.get("ANTHROPIC_API_KEY") and not args.no_llm:
             import analyze  # imported lazily so --no-llm works without the SDK
-            upd = analyze.run(today, models, benchmarks, incidents, perception, items)
+            upd = analyze.run(today, models, benchmarks, incidents, perception, items, ciso_brief)
             if upd:
                 changes = merge(upd, today, models, benchmarks, incidents, perception, news, trends)
                 changes.insert(0, upd.run_summary)
                 mode = "claude"
+                if upd.ciso_brief:
+                    known = {m["id"] for m in models["models"]}
+                    ciso_brief = {"date": today, "items": [
+                        {**b.model_dump(), "model_ids": [i for i in b.model_ids if i in known]}
+                        for b in upd.ciso_brief[:5]]}
+                    changes.append(f"CISO brief: {len(ciso_brief['items'])} items")
         if mode != "claude":
             # Without Claude: surface the most-engaged items that mention a tracked model.
             top = sorted((it for it in items if it["models"]),
@@ -264,7 +272,10 @@ def main() -> None:
                       ("perception.json", perception), ("news.json", news), ("trends.json", trends)]:
         save(name, obj)
     snapshot(today, models, benchmarks, perception, buzz)
-    save("meta.json", {"updated": stamp, "mode": mode, "changes": changes[:30]})
+    meta = {"updated": stamp, "mode": mode, "changes": changes[:30]}
+    if ciso_brief:
+        meta["brief"] = ciso_brief
+    save("meta.json", meta)
     log(f"done ({mode}); {len(changes)} changes")
     for c in changes:
         log(f"  • {c}")

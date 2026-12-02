@@ -624,7 +624,47 @@
       `${days} snapshot${days === 1 ? "" : "s"} recorded — trend lines fill in as the history grows.`;
   }
 
+  // ---------- CISO brief ----------
+  // Written by Claude at each refresh (meta.json "brief"): what changed, what it means, what to do.
+  function briefText(b) {
+    const lines = [`AI Cyber Watch: CISO brief, ${fmtDate(b.date)}`, ""];
+    b.items.forEach((it, i) => lines.push(`${i + 1}. ${it.signal}`, `   So what: ${it.implication}`, `   Do: ${it.action}`,
+      ...(it.source_url ? [`   Source: ${it.source_url}`] : []), ""));
+    lines.push(`Full dashboard: ${location.origin}${location.pathname}`);
+    return lines.join("\n");
+  }
+  function renderBrief() {
+    const b = (D.meta || {}).brief;
+    const show = !!(b && b.items && b.items.length);
+    $("brief").hidden = !show;
+    $("nav-brief").hidden = !show;
+    if (!show) return;
+    const age = Math.round((Date.now() - parseDate(b.date)) / DAY);
+    $("brief-meta").textContent = `What changed and what to do about it · written ${fmtDate(b.date)}` +
+      (age > 8 ? ` · ${age} days old, so check the incidents below for anything newer` : "");
+    $("brief-items").replaceChildren(...b.items.map((it) => {
+      const names = (it.model_ids || []).map((id) => (model(id) || {}).name).filter(Boolean);
+      let host = "";
+      try { host = new URL(it.source_url).hostname.replace(/^www\./, ""); } catch (_) { /* no usable URL */ }
+      return h("li", {},
+        h("p", { class: "b-signal", text: it.signal }),
+        h("p", { class: "b-impl" }, h("span", { class: "b-label", text: "So what " }), it.implication),
+        h("p", { class: "b-action" }, h("span", { class: "b-label", text: "Do " }), it.action),
+        h("p", { class: "b-meta muted small" }, ...[names.join(", "), host ? link(host, it.source_url) : null]
+          .filter(Boolean).flatMap((x, i) => (i ? [" · ", x] : [x]))));
+    }));
+    const text = briefText(b);
+    $("brief-email").href = `mailto:?subject=${encodeURIComponent(`AI cyber brief, ${fmtDate(b.date)}`)}&body=${encodeURIComponent(text)}`;
+    const copy = $("brief-copy");
+    copy.onclick = async () => {
+      try { await navigator.clipboard.writeText(text); copy.textContent = "Copied"; }
+      catch (_) { copy.textContent = "Copy failed"; }
+      setTimeout(() => { copy.textContent = "Copy"; }, 2000);
+    };
+  }
+
   function renderAll() {
+    renderBrief();
     renderFilters();
     renderKpis();
     renderBoard();
