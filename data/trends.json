@@ -55,6 +55,11 @@
           "date": "2026-10-26",
           "value": 3.0,
           "source": "https://www.orcarouter.ai/blog/kimi-k3-1-pro-cyber-capability"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.0,
+          "source": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
         }
       ],
       "note": "GLM-5.3, the most cyber-capable open-weight model, trails the US frontier by ~4 months on CAISI's aggregate cyber benchmarks."

@@ -530,6 +530,16 @@
       "description": "Added automatically; not counted in the index until reviewed.",
       "url": "",
       "auto_added": "2026-11-20"
+    },
+    {
+      "id": "aisi_zero_energy",
+      "name": "UK AISI Zero Energy cyber range (safeguards disabled)",
+      "kind": "capability",
+      "unit": "%",
+      "higher_is_better": true,
+      "description": "Added automatically; not counted in the index until reviewed.",
+      "url": "",
+      "auto_added": "2026-12-02"
     }
   ],
   "scores": [
@@ -2757,6 +2767,36 @@
       "self_reported": true,
       "note": "Defensive measure: secure code generation at the hardest difficulty tier. Developer self-reported.",
       "source": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+      "auto": true
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "benchmark": "aisi_zero_energy",
+      "value": 100.0,
+      "date": "2026-12-01",
+      "self_reported": false,
+      "note": "Independent evaluator (UK AISI). Pre-release model tested 2026-11-10 to 11-13: 12/12 runs solved; median 15.4h, 73.1M tokens, ~$168 per solve (fastest 5h18m at ~$50). Caveats AISI and press flag: cyber safeguards/classifiers disabled and max reasoning effort; no defenders monitoring the range; a missed router vulnerability let models reach internal services, effectively granting an unintended initial foothold.",
+      "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "auto": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "benchmark": "aisi_zero_energy",
+      "value": 100.0,
+      "date": "2026-12-01",
+      "self_reported": false,
+      "note": "Independent evaluator (UK AISI). 11/11 completed runs solved (a 12th aborted on infrastructure issues); median 42.6h, 107.5M tokens, $429 per solve (range $244-$1,205). Same caveats as the GPT-6.2 Astra run: safeguards disabled, no defenders, unintended extra network access from a missed router flaw.",
+      "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "auto": true
+    },
+    {
+      "model": "gpt-5-6-sol",
+      "benchmark": "aisi_zero_energy",
+      "value": 0.0,
+      "date": "2026-12-01",
+      "self_reported": false,
+      "note": "Independent evaluator (UK AISI). Solved 0 of all attempts; AISI notes it might still succeed with more tokens, time or better scaffolding.",
+      "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
       "auto": true
     }
   ]

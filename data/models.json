@@ -76,6 +76,32 @@
   },
   "models": [
     {
+      "id": "ergo",
+      "name": "Amazon Ergo",
+      "provider": "other",
+      "category": "open",
+      "status": "active",
+      "released": "2026-12-01",
+      "access": "Open weights on Hugging Face under a commercial-use license; also served via Amazon Bedrock, SGLang and vLLM.",
+      "aliases": [
+        "Ergo",
+        "Amazon Ergo"
+      ],
+      "notes": "Amazon's first internally developed open-weight model (1.1T total / 55B active params, 1M-token context), announced at re:Invent. Amazon's AI Service Card says Ergo was tested on a suite covering vulnerability identification, exploit execution and secure code generation, with Amazon security expert review and external red-teaming by Gray Swan under its Frontier Model Safety Framework. No numeric cyber scores published yet; the full Frontier Model Safety Report is listed as forthcoming, so Ergo is tracked without scores. Provider recorded as 'other' pending an 'amazon' provider entry.",
+      "sources": [
+        {
+          "title": "Amazon releases its first open-weight model, Ergo",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "title": "Amazon AI Service Card — Amazon Ergo",
+          "url": "https://docs.aws.amazon.com/ai/responsible-ai/amazon-ergo/overview.html"
+        }
+      ],
+      "auto_added": "2026-12-02",
+      "index": null
+    },
+    {
       "id": "hy4-flash",
       "name": "Hunyuan Hy4 Flash",
       "provider": "tencent",
@@ -2589,5 +2615,5 @@
       ]
     }
   ],
-  "updated": "2026-11-30T19:25+00:00"
+  "updated": "2026-12-02T11:03+00:00"
 }
