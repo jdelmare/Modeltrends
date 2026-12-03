@@ -3,6 +3,28 @@
   "items": [
     {
       "date": "2026-12-02",
+      "kind": "social",
+      "title": "OpenAI: Preserve GPT-6 and Other Legacy Models. Protect Our Freedom to Choose",
+      "source": "Hacker News",
+      "url": "https://drive.google.com/file/d/1LWbWO8dO5gN-V6oD7CAXRtLo_f1Mi0-I/view?usp=drivesdk",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "article",
+      "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+      "models": [
+        "gpt-6-2-astra",
+        "gpt-6-astra",
+        "gpt-5-6-sol"
+      ]
+    },
+    {
+      "date": "2026-12-02",
       "kind": "article",
       "title": "UK's Hardest AI Hacking Test Doesn't Survive Its First Round",
       "source": "SecurityWeek",
@@ -542,23 +564,7 @@
       "source": "The Register",
       "url": "https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139",
       "models": []
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "'Sleeper agent' tactic hides payloads in open-weight AI models",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-      "models": []
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "paper",
-      "title": "Eight in Ten LLMs Leak System-Prompt Secrets: an agentic CTF audit of 363 OpenRouter models",
-      "source": "arXiv cs.CR",
-      "url": "https://arxiv.org/abs/2611.21956v1",
-      "models": []
     }
   ],
-  "updated": "2026-12-02T11:19+00:00"
+  "updated": "2026-12-03T07:39+00:00"
 }

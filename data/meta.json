@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-02T11:19+00:00",
-  "mode": "claude",
-  "changes": [
-    "UK AISI's primary write-up confirms GPT-6 Astra and GPT-6.2 Astra solved the Zero Energy cyber range (safeguards disabled, median $168/solve for 6.2) while GPT-5.6 Sol scored zero, and governments in Canada and the UK publicly attributed fresh breaches to AI-assisted attackers as CISA/FBI named five agentic offensive frameworks. On the supply-chain side, a Docker Sandboxes flaw and the TrojanPony campaign both put AI coding agents and their API keys in attackers' hands, and abliterated/uncensored builds of GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro appeared on Hugging Face.",
-    "incident: 'TrojanPony' poisons AI coding-agent skills and plug-ins, spreading malware across 400+ repositories",
-    "perception: 8 models re-scored",
-    "CISO brief: 5 items"
-  ],
+  "updated": "2026-12-03T07:39+00:00",
+  "mode": "feeds",
+  "changes": [],
   "brief": {
     "date": "2026-12-02",
     "items": [
