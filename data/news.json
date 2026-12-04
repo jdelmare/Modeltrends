@@ -2,6 +2,27 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-03",
+      "kind": "social",
+      "title": "Google DeepMind Claims Cohen-Lenstra 5-Torsion Proof with Gemini 4",
+      "source": "Hacker News",
+      "url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/",
+      "models": [
+        "gemini-4-argon"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "social",
+      "title": "GPT-6.2 Astra still strongest in Vision",
+      "source": "Hacker News",
+      "url": "https://roboflow.com/blog/introducing-object-detection-v2-in-roboflow-playground",
+      "models": [
+        "gpt-6-2-astra",
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "kind": "social",
       "title": "OpenAI: Preserve GPT-6 and Other Legacy Models. Protect Our Freedom to Choose",
@@ -548,23 +569,7 @@
       "source": "Dark Reading",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
       "models": []
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "Attackers are using AI agents to automate cybercrime at 'industrial scale', FBI and AWS warn",
-      "source": "The Register",
-      "url": "https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223",
-      "models": []
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "Ubuntu gets AI-generated security fixes for Pro subscribers willing to test them pre-review",
-      "source": "The Register",
-      "url": "https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139",
-      "models": []
     }
   ],
-  "updated": "2026-12-03T07:39+00:00"
+  "updated": "2026-12-04T14:58+00:00"
 }

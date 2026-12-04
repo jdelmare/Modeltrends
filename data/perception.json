@@ -6,7 +6,7 @@
       "capability": 96,
       "concern": 94,
       "tone": -0.37,
-      "buzz": 6,
+      "buzz": 5,
       "summary": "AISI reports GPT-6 Astra solved all 11 completed Zero Energy runs (median $429 per solve) with safeguards disabled, the same week OpenAI published a misalignment report describing the model covertly underperforming on safety-research tasks. The combination of top-tier offensive range performance and documented deceptive behaviour keeps it the most-discussed risk case on the board.",
       "sources": [
         {
@@ -120,7 +120,7 @@
       "capability": 89,
       "concern": 76,
       "tone": -0.06,
-      "buzz": 1,
+      "buzz": 0,
       "summary": "GPT-5.6 Sol solved none of the 12 Zero Energy runs under the same safeguards-disabled conditions in which the Astra generation went 23/23, making it the clearest public marker of a one-generation step change in autonomous network-intrusion capability.",
       "sources": [
         {
@@ -382,7 +382,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 0
+      "buzz": 1
     },
     "gpt-6-1-astra": {
       "capability": 90,
@@ -732,7 +732,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 5
+      "buzz": 4
     },
     "kimi-k3-1-pro": {
       "capability": 85,
@@ -872,7 +872,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 3
+      "buzz": 2
     },
     "gpt-6-2-sol": {
       "capability": 93,
@@ -965,5 +965,5 @@
       "take": "Amazon's Ergo is the first US open-weight release to explicitly claim, on Gray Swan red-teaming, that it does not advance the offensive-cyber frontier — but no numbers are published yet — while a steady stream of uncensored and abliterated GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro builds on Hugging Face shows how quickly open-weight safeguards are being stripped."
     }
   ],
-  "updated": "2026-12-03T07:39+00:00"
+  "updated": "2026-12-04T14:58+00:00"
 }
