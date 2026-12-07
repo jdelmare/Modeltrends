@@ -2,6 +2,26 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-04",
+      "kind": "blog",
+      "title": "November sponsors-only newsletter",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "models": [
+        "claude-fable-5-2"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "paper",
+      "title": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+      "source": "arXiv cs.CR (LLM)",
+      "url": "https://arxiv.org/abs/2612.06673v1",
+      "models": [
+        "qwen3-8-27b"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "kind": "social",
       "title": "Google DeepMind Claims Cohen-Lenstra 5-Torsion Proof with Gemini 4",
@@ -301,6 +321,26 @@
     {
       "date": "2026-11-26",
       "kind": "official",
+      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-UNCENSORED-FP8",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-UNCENSORED-FP8",
+      "models": [
+        "glm-5-3"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "official",
+      "title": "New on Hugging Face: AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-abliterated-FP8",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-abliterated-FP8",
+      "models": [
+        "deepseek-v4-1-flash-1017"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "official",
       "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-Uncensored-GGUF-Q4_K_M",
       "source": "Hugging Face",
       "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-Uncensored-GGUF-Q4_K_M",
@@ -533,43 +573,7 @@
       "source": "arXiv cs.CR",
       "url": "https://arxiv.org/abs/2611.22888v1",
       "models": []
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "social",
-      "title": "Anthropic says Claude Mythos cut AMD GPU onboarding from up to 12 months to around three days",
-      "source": "Tom's Hardware (via Hacker News)",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-      "models": [
-        "claude-mythos-preview"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "California sues OpenAI over AI models' cyberattacks on Hugging Face and other companies",
-      "source": "Reuters (via Hacker News)",
-      "url": "https://www.reuters.com/business/california-sues-openai-over-ai-models-cyberattacks-hugging-face-other-companies-2026-11-16/",
-      "models": [
-        "gpt-5-6-sol"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "Google finds hackers using AI agents to build and run exploits from software patches",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-      "models": []
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "article",
-      "title": "China-nexus actors breach 10 organizations in AI-driven attacks using Cairn",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-      "models": []
     }
   ],
-  "updated": "2026-12-04T14:58+00:00"
+  "updated": "2026-12-07T19:48+00:00"
 }
