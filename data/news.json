@@ -2,6 +2,28 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-09",
+      "kind": "social",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "source": "Hacker News",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "models": [
+        "kimi-k3-1-pro",
+        "claude-mythos-5",
+        "claude-mythos-preview"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "social",
+      "title": "OpenAI routes some Codex users to GPT 6.3 Astra",
+      "source": "Hacker News",
+      "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "kind": "blog",
       "title": "November sponsors-only newsletter",
@@ -557,23 +579,7 @@
         "gpt-6-2-sol",
         "gpt-6-astra"
       ]
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "official",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "models": []
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "paper",
-      "title": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation",
-      "source": "arXiv cs.CR",
-      "url": "https://arxiv.org/abs/2611.22888v1",
-      "models": []
     }
   ],
-  "updated": "2026-12-07T19:48+00:00"
+  "updated": "2026-12-09T21:14+00:00"
 }
