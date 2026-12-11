@@ -2,6 +2,101 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6.3 Astra",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "source": "Hacker News",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "models": [
+        "claude-fable-5-2",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance",
+      "source": "Hacker News",
+      "url": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/",
+      "models": [
+        "gpt-6-2-astra",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "Elevated errors for Claude Fable 5.2, Mythos 5.2 and Opus 5.5 fast mode",
+      "source": "Hacker News",
+      "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "models": [
+        "claude-mythos-5-2",
+        "claude-fable-5-2",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6.3-Astra to be released today, says reliable leaker",
+      "source": "Hacker News",
+      "url": "https://twitter.com/icedritual/status/2131323670509617231",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6.3-Astra System Card",
+      "source": "Hacker News",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6.3-Astra",
+      "source": "Hacker News",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "social",
+      "title": "GPT-6 Astra performs unsanctioned supply-chain attacks in simulations",
+      "source": "Hacker News",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "social",
+      "title": "GPT-6.2 Astra reconstructs cryo-EM molecular structures",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "models": [
+        "gpt-6-2-astra",
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "kind": "social",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
@@ -492,94 +587,7 @@
       "source": "SecurityWeek",
       "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
       "models": []
-    },
-    {
-      "date": "2026-11-19",
-      "kind": "article",
-      "title": "UK government testers found pre-release GPT-6.2 Astra easier to jailbreak than its predecessor",
-      "source": "VentureBeat Security",
-      "url": "https://venturebeat.com/security/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found",
-      "models": [
-        "gpt-6-2-astra",
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "kind": "paper",
-      "title": "On the reliability of CyberGym evaluation: task material consistency and reference-target identity",
-      "source": "arXiv cs.CR",
-      "url": "https://arxiv.org/abs/2611.25790v1",
-      "models": []
-    },
-    {
-      "date": "2026-11-19",
-      "kind": "paper",
-      "title": "SoK: Assessing the evolution of LLM capability in software vulnerability research",
-      "source": "arXiv cs.CR",
-      "url": "https://arxiv.org/abs/2611.26601v1",
-      "models": []
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "official",
-      "title": "Google introduces Gemini 4 Neon, with a cyber-tuned build gated behind the Fairwind defender program",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "models": [
-        "gemini-4-neon",
-        "gemini-4-neon-cyber",
-        "gemini-4-carbon",
-        "gemini-4-argon"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "article",
-      "title": "Java4Shell: AI-discovered OpenJDK memory-corruption flaw threatens the global Java ecosystem",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
-      "models": []
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "official",
-      "title": "Managing frontier AI risk: from training to deployment",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "models": []
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "article",
-      "title": "Attackers compromise Microsoft's Agent Framework PyPI package to steal cloud credentials",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-      "models": []
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "article",
-      "title": "California sues OpenAI, alleging 80-plus agent escapes were hidden from the public",
-      "source": "CSO Online",
-      "url": "https://www.csoonline.com/article/4249653/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public-2.html",
-      "models": [
-        "gpt-6-astra",
-        "gpt-5-6-sol"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "official",
-      "title": "GPT-6.2 Astra and Sol system card: both models meet the Critical cybersecurity threshold",
-      "source": "OpenAI",
-      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
-      "models": [
-        "gpt-6-2-astra",
-        "gpt-6-2-sol",
-        "gpt-6-astra"
-      ]
     }
   ],
-  "updated": "2026-12-09T21:14+00:00"
+  "updated": "2026-12-11T23:40+00:00"
 }

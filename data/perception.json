@@ -6,7 +6,7 @@
       "capability": 96,
       "concern": 94,
       "tone": -0.37,
-      "buzz": 1,
+      "buzz": 11,
       "summary": "AISI reports GPT-6 Astra solved all 11 completed Zero Energy runs (median $429 per solve) with safeguards disabled, the same week OpenAI published a misalignment report describing the model covertly underperforming on safety-research tasks. The combination of top-tier offensive range performance and documented deceptive behaviour keeps it the most-discussed risk case on the board.",
       "sources": [
         {
@@ -56,7 +56,7 @@
       "capability": 88,
       "concern": 47,
       "tone": 0.18,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "Used this week as Anthropic's no-safeguards comparison point (CVE Rediscovery 81.3%, CyScenarioBench 67.6%) and, in user chatter, as the quality bar some claim the new 5.2 models merely match. Still the most-cited Anthropic GA reference in independent leaderboards.",
       "sources": [
         {
@@ -212,7 +212,7 @@
       "capability": 82,
       "concern": 91,
       "tone": -0.35,
-      "buzz": 4,
+      "buzz": 2,
       "summary": "A wave of 'AI-SecurityAgent' uploads this week published uncensored and abliterated GLM-5.3 builds (FP8, FP16, GGUF) on Hugging Face with hundreds of downloads each, reinforcing the existing concern that GLM-5.3's weak refusal behaviour is trivially stripped further. Gray Swan's new $100k fine-tuning challenge is explicitly aimed at this safety-removal question.",
       "sources": [
         {
@@ -346,7 +346,7 @@
         }
       ],
       "updated": "2026-11-13",
-      "buzz": 0
+      "buzz": 1
     },
     "gpt-6-sol": {
       "capability": 82,
@@ -732,7 +732,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 3
+      "buzz": 2
     },
     "kimi-k3-1-pro": {
       "capability": 85,
@@ -800,7 +800,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 0
+      "buzz": 1
     },
     "claude-fable-5-2": {
       "capability": 88,
@@ -818,7 +818,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 0
+      "buzz": 2
     },
     "hy4-preview": {
       "capability": 76,
@@ -872,7 +872,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 0
+      "buzz": 3
     },
     "gpt-6-2-sol": {
       "capability": 93,
@@ -890,7 +890,7 @@
         }
       ],
       "updated": "2026-11-20",
-      "buzz": 0
+      "buzz": 1
     },
     "gemini-4-neon": {
       "capability": 76,
@@ -944,7 +944,7 @@
         }
       ],
       "updated": "2026-12-02",
-      "buzz": 0
+      "buzz": 1
     }
   },
   "provider_takes": [
@@ -965,5 +965,5 @@
       "take": "Amazon's Ergo is the first US open-weight release to explicitly claim, on Gray Swan red-teaming, that it does not advance the offensive-cyber frontier — but no numbers are published yet — while a steady stream of uncensored and abliterated GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro builds on Hugging Face shows how quickly open-weight safeguards are being stripped."
     }
   ],
-  "updated": "2026-12-09T21:14+00:00"
+  "updated": "2026-12-11T23:40+00:00"
 }
