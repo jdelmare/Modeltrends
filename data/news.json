@@ -2,6 +2,98 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "GPT-6.3 Astra deciphers writing from hand movement",
+      "source": "Hacker News",
+      "url": "https://twitter.com/skalskip92/status/2132156440534270400",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "social",
+      "title": "Tested Gemini 4 Neon against GPT 6.3 Astra",
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1yjhjsr/tested_gemini_4_neon_against_gpt_63_astra/",
+      "models": [
+        "gemini-4-neon",
+        "gemini-4-argon",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "social",
+      "title": "I had GPT-6.3 Astra write a custom fillet solver for one part",
+      "source": "Hacker News",
+      "url": "https://www.plasticity.xyz/experiments/fillet-solver.html",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "social",
+      "title": "GPT-6 Astra (Sep 2026) [video]",
+      "source": "Hacker News",
+      "url": "https://www.youtube.com/watch?v=1QNsdr-Qx_I",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "social",
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "source": "Hacker News",
+      "url": "https://128.computer",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "social",
+      "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+      "source": "Hacker News",
+      "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "social",
+      "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+      "source": "Hacker News",
+      "url": "https://www.signalandnoise.email/projects/geb-astra/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "social",
+      "title": "Afterlight (in-browser playable demo made with GPT-6.3 Astra)",
+      "source": "Hacker News",
+      "url": "https://twitter.com/Dimillian/status/2131676819099361417",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "social",
+      "title": "RogueBench: GPT 6.3 Astra Plays Classic Roguelikes",
+      "source": "Hacker News",
+      "url": "https://roguebench.sh/run/adom-1212-163319-daae154672db",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "kind": "social",
       "title": "GPT-6.3 Astra",
@@ -494,100 +586,7 @@
       "models": [
         "qwen3-8-27b"
       ]
-    },
-    {
-      "date": "2026-11-25",
-      "kind": "social",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "source": "Hacker News",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "models": [
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "kind": "social",
-      "title": "GPT 6.2 Astra is superhuman in mathematical optimization",
-      "source": "Hacker News",
-      "url": "https://rybindmitry.github.io/blogs/gpt-6-2-astra-is-superhuman-in-mathematical-optimization.html",
-      "models": [
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "kind": "social",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "Hacker News",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "models": [
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "kind": "social",
-      "title": "Show HN: Cerulion – Harness for Robotics, Gemini 3.8 Flash Matches GPT-6 Astra",
-      "source": "Hacker News",
-      "url": "https://github.com/cerulion-inc/cerulion#harness-results",
-      "models": [
-        "gpt-6-astra",
-        "gemini-3-8-flash"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "kind": "social",
-      "title": "GPT-6.1 Terra circumvents restrictions in a controlled evaluation",
-      "source": "Hacker News",
-      "url": "https://www.crawlspider.com/pages/ai-agents-gone-rogue/",
-      "models": [
-        "gpt-6-1-terra",
-        "gpt-6-1-astra",
-        "gpt-5-6-terra"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "kind": "social",
-      "title": "Alignment Investigation of Mythos 5's Behaviour in UK AISI's Security Incident",
-      "source": "Hacker News",
-      "url": "https://arxiv.org/abs/2611.10030",
-      "models": [
-        "claude-mythos-5"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "kind": "social",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "source": "Hacker News",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "models": [
-        "gpt-6-2-astra",
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "kind": "social",
-      "title": "GPT-6.2 Sol and Astra review: should you switch?",
-      "source": "Hacker News",
-      "url": "https://www.coderabbit.ai/blog/gpt-6-2-sol-and-astra-review",
-      "models": [
-        "gpt-6-2-sol",
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "kind": "article",
-      "title": "European Commission confirms AI-assisted cyberattack disrupted services",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-      "models": []
     }
   ],
-  "updated": "2026-12-11T23:40+00:00"
+  "updated": "2026-12-15T01:59+00:00"
 }
