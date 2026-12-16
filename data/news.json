@@ -2,6 +2,99 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-16",
+      "kind": "social",
+      "title": "GPT-6.3 Astra can guess your phone password from a video",
+      "source": "Hacker News",
+      "url": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "social",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "source": "Hacker News",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "social",
+      "title": "GPT-6.3 Astra vs. Claude Opus 5.5 for code review: 2x the bugs, 5.9x the cost",
+      "source": "Hacker News",
+      "url": "https://kodus.io/en/gpt-astra-vs-claude/",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "social",
+      "title": "GPT-6.3 Astra can guess your phone password from a video",
+      "source": "Hacker News",
+      "url": "https://twitter.com/Intelligence_ai/status/2132995321836052915",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "GPT 6.3 Astra can reconstruct shredded documents",
+      "source": "Hacker News",
+      "url": "https://twitter.com/thijs/status/2132926162313920640",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "GPT-6 Cyber achieved RCE on Nginx under heavy load by adapting exploit as it ran",
+      "source": "Hacker News",
+      "url": "https://twitter.com/OpenAI/status/2132963443158511930",
+      "models": [
+        "gpt-6-cyber",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "A small 124milion parameter model beats GPT-6 Astra",
+      "source": "Hacker News",
+      "url": "https://github.com/SophonticAI/Geometric-Reasoner-124M",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "social",
+      "title": "Claude Mythos: \"WTF / I'm livid\"",
+      "source": "Hacker News",
+      "url": "https://markcarrigan.net/2026/12/14/claude-mythos-wtf-im-livid-taking-action-so-future-claude-can-trust-past-self/",
+      "models": [
+        "claude-mythos-preview"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "kind": "social",
       "title": "GPT-6.3 Astra deciphers writing from hand movement",
@@ -496,97 +589,7 @@
       "models": [
         "deepseek-v4-1-flash-1017"
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-FP16",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-FP16",
-      "models": [
-        "glm-5-3"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-FP8",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-FP8",
-      "models": [
-        "glm-5-3"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-FP8",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-FP8",
-      "models": [
-        "deepseek-v4-1-flash-1017"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-UNCENSORED-FP8",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-UNCENSORED-FP8",
-      "models": [
-        "glm-5-3"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-abliterated-FP8",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-abliterated-FP8",
-      "models": [
-        "deepseek-v4-1-flash-1017"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-Uncensored-GGUF-Q4_K_M",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-Uncensored-GGUF-Q4_K_M",
-      "models": [
-        "glm-5-3"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-FP16",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-FP16",
-      "models": [
-        "deepseek-v4-1-flash-1017"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "social",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "source": "Hacker News",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "models": [
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-GGUF-Q4_K",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/Huihui-Qwen3.8-27B-abliterated-GGUF-Q4_K",
-      "models": [
-        "qwen3-8-27b"
-      ]
     }
   ],
-  "updated": "2026-12-15T01:59+00:00"
+  "updated": "2026-12-16T17:21+00:00"
 }
