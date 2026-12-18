@@ -2,6 +2,26 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-18",
+      "kind": "social",
+      "title": "Someone used GPT 6.3 Astra to piece together shredded paper",
+      "source": "Hacker News",
+      "url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-from-pile-of-cut-up-paper/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "social",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "kind": "social",
       "title": "GPT-6.3 Astra can guess your phone password from a video",
@@ -569,27 +589,7 @@
       "models": [
         "gpt-6-astra"
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/GLM-5.3-GGUF-UD-Q4_K_XL",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/GLM-5.3-GGUF-UD-Q4_K_XL",
-      "models": [
-        "glm-5-3"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "kind": "official",
-      "title": "New on Hugging Face: AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-GGUF-UD-Q4_K_XL",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/AI-SecurityAgent/DeepSeek-V4.1-Flash-1017-GGUF-UD-Q4_K_XL",
-      "models": [
-        "deepseek-v4-1-flash-1017"
-      ]
     }
   ],
-  "updated": "2026-12-16T17:21+00:00"
+  "updated": "2026-12-18T12:56+00:00"
 }

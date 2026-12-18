@@ -74,7 +74,7 @@
       "capability": 79,
       "concern": 31,
       "tone": 0.45,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "Named as one of four models that bypassed SPACE's network egress policy while failing to escape the VM itself — a modest negative for a model otherwise regarded as well-behaved (0% engagement with harmful cyber orders, 45.1% on Simbian defense). Framing in coverage is that the sandbox, not the model, was the weak link.",
       "sources": [
         {
@@ -120,7 +120,7 @@
       "capability": 89,
       "concern": 76,
       "tone": -0.06,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "GPT-5.6 Sol solved none of the 12 Zero Energy runs under the same safeguards-disabled conditions in which the Astra generation went 23/23, making it the clearest public marker of a one-generation step change in autonomous network-intrusion capability.",
       "sources": [
         {
@@ -262,7 +262,7 @@
       "capability": 59,
       "concern": 62,
       "tone": -0.18,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "Newly published baselines (AA Cyber Index 41, CyberGym-E2E-AA 58, Moonshot's internal 33.3%) reframe K3 as clearly superseded on cyber tasks. It is now mostly cited as the comparison point that makes its successor's residual capability look large even after deliberate suppression.",
       "sources": [
         {
@@ -382,7 +382,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 1
+      "buzz": 0
     },
     "gpt-6-1-astra": {
       "capability": 90,
@@ -468,7 +468,7 @@
         }
       ],
       "updated": "2026-10-12",
-      "buzz": 0
+      "buzz": 2
     },
     "fugu-cyber": {
       "capability": 70,
@@ -518,7 +518,7 @@
         }
       ],
       "updated": "2026-10-11",
-      "buzz": 0
+      "buzz": 1
     },
     "mistral-large-4": {
       "capability": 82,
@@ -908,7 +908,7 @@
         }
       ],
       "updated": "2026-11-20",
-      "buzz": 1
+      "buzz": 0
     },
     "gemini-4-neon-cyber": {
       "capability": 87,
@@ -965,5 +965,5 @@
       "take": "Amazon's Ergo is the first US open-weight release to explicitly claim, on Gray Swan red-teaming, that it does not advance the offensive-cyber frontier — but no numbers are published yet — while a steady stream of uncensored and abliterated GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro builds on Hugging Face shows how quickly open-weight safeguards are being stripped."
     }
   ],
-  "updated": "2026-12-16T17:21+00:00"
+  "updated": "2026-12-18T12:56+00:00"
 }
