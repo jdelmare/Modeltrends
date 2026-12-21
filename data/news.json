@@ -2,6 +2,69 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-21",
+      "kind": "social",
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1ypogaa/astras_latest_nerf_seems_to_only_be_on_certain/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "social",
+      "title": "We put GPT-6.3 Astra and Codex inside a game",
+      "source": "Hacker News",
+      "url": "https://twitter.com/georgexenosai/status/2135022276420538420",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "social",
+      "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+      "source": "Hacker News",
+      "url": "https://github.com/pavelloca/taptrace",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "social",
+      "title": "Silent GPT-6.3-Astra → GPT-5.6-Luna Account Downgrades",
+      "source": "Hacker News",
+      "url": "https://github.com/Armancollab/gpt-6-3-astra-routing-evidence",
+      "models": [
+        "gpt-6-luna",
+        "gpt-6-astra",
+        "gpt-5-6-sol"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "social",
+      "title": "GPT 6.3 Astra is a breakthrough in terms of efficient high performance",
+      "source": "Hacker News",
+      "url": "https://micjm.com/blog/gpt-6-3-astra-is-a-token-efficiency-breakthrough/",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "social",
+      "title": "Testing a GPT-4o to GPT-6 Luna migration on 15 tickets",
+      "source": "Hacker News",
+      "url": "https://www.evalshift.dev/blog/gpt-4o-to-gpt-6-luna",
+      "models": [
+        "gpt-6-luna",
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "kind": "social",
       "title": "Someone used GPT 6.3 Astra to piece together shredded paper",
@@ -17,6 +80,16 @@
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "source": "Hacker News",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "social",
+      "title": "Test claims GPT-6.3 Astra can guess your phone's PIN just by watching you type",
+      "source": "Hacker News",
+      "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/",
       "models": [
         "gpt-6-astra"
       ]
@@ -529,67 +602,7 @@
       "models": [
         "ergo"
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "models": []
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "article",
-      "title": "'TrojanPony' targets AI coding tools, sends malware galloping across 400+ repos",
-      "source": "Dark Reading",
-      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-      "models": []
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "article",
-      "title": "Anthropic announces six-week delay for its next frontier model to address safety and security",
-      "source": "CyberScoop",
-      "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
-      "models": []
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "social",
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "source": "Anthropic / Hacker News",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "models": [
-        "claude-mythos-5-2"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "article",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "models": []
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "article",
-      "title": "Exclusive: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
-      "models": []
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "social",
-      "title": "Stanford physicist proposes a quantum gravity theory built with GPT-6 Astra",
-      "source": "Hacker News",
-      "url": "https://mlq.ai/news/stanford-physicist-proposes-a-quantum-gravity-theory-built-with-gpt-6-astra/",
-      "models": [
-        "gpt-6-astra"
-      ]
     }
   ],
-  "updated": "2026-12-18T12:56+00:00"
+  "updated": "2026-12-21T15:39+00:00"
 }
