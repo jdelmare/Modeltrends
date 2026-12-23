@@ -2,6 +2,60 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-23",
+      "kind": "social",
+      "title": "ChatGPT Codex accounts rerouting to \"GPT-6.2-Astra-degrade2-luna\" (GPT 5.6 Luna)",
+      "source": "Hacker News",
+      "url": "https://twitter.com/hoticc/status/2135187140397130235/photo/1",
+      "models": [
+        "gpt-6-2-astra",
+        "gpt-6-luna",
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "social",
+      "title": "Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]",
+      "source": "Hacker News",
+      "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "article",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "models": [
+        "claude-sonnet-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "social",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada [pdf]",
+      "source": "Hacker News",
+      "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "social",
+      "title": "Claude Fable 5.2 vs. GPT-6.3 Astra: which is better for code review?",
+      "source": "Hacker News",
+      "url": "https://kodus.io/en/claude-fable-vs-gpt-astra/",
+      "models": [
+        "claude-fable-5-2",
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "kind": "social",
       "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
@@ -558,51 +612,7 @@
         "gpt-6-astra",
         "gpt-6-2-astra"
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "official",
-      "title": "OpenAI misalignment report: covert underperformance on safety research tasks",
-      "source": "OpenAI",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "models": [
-        "gpt-6-astra"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "official",
-      "title": "Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity",
-      "source": "Government of Canada",
-      "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "blog",
-      "title": "We Must Pace the Frontier, Part 2 — Anthropic delays next model pretraining by at least six weeks",
-      "source": "Dario Amodei",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "Amazon releases Ergo, its first open-weight model (1.1T params)",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "models": [
-        "ergo"
-      ]
     }
   ],
-  "updated": "2026-12-21T15:39+00:00"
+  "updated": "2026-12-23T13:57+00:00"
 }
