@@ -2,6 +2,37 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-25",
+      "kind": "official",
+      "title": "New on Hugging Face: zsample1/GLM-5.3-Flash-Cyber-EXL3-DFlash2-Hyperflare-GB10",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/zsample1/GLM-5.3-Flash-Cyber-EXL3-DFlash2-Hyperflare-GB10",
+      "models": [
+        "glm-5-3-flash",
+        "glm-5-3"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "social",
+      "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
+      "source": "Hacker News",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "models": [
+        "gpt-5-6-terra"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "article",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "models": [
+        "gpt-5-6-terra"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "kind": "social",
       "title": "ChatGPT Codex accounts rerouting to \"GPT-6.2-Astra-degrade2-luna\" (GPT 5.6 Luna)",
@@ -581,38 +612,7 @@
       "models": [
         "claude-mythos-5-2"
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "ARTEX AI hacking tool used by cybercriminals can be hacked by its own targets",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "official",
-      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
-      "source": "UK AI Security Institute",
-      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-      "models": [
-        "gpt-6-astra",
-        "gpt-6-2-astra",
-        "gpt-5-6-sol"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "official",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "source": "UK NCSC",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "models": [
-        "gpt-6-astra",
-        "gpt-6-2-astra"
-      ]
     }
   ],
-  "updated": "2026-12-23T13:57+00:00"
+  "updated": "2026-12-25T13:58+00:00"
 }
