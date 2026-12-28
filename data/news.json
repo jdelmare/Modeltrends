@@ -2,6 +2,16 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-26",
+      "kind": "social",
+      "title": "Opus 5.6 beats GPT 6.3 Astra at Heroes 3",
+      "source": "Hacker News",
+      "url": "https://heroesbench.com/opus-vs-astra",
+      "models": [
+        "gpt-6-astra"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "kind": "official",
       "title": "New on Hugging Face: zsample1/GLM-5.3-Flash-Cyber-EXL3-DFlash2-Hyperflare-GB10",
@@ -602,17 +612,7 @@
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "Amid encryption rumors, Anthropic reveals AI-found attack on post-quantum crypto",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-      "models": [
-        "claude-mythos-5-2"
-      ]
     }
   ],
-  "updated": "2026-12-25T13:58+00:00"
+  "updated": "2026-12-28T16:51+00:00"
 }
