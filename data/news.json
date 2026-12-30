@@ -2,6 +2,70 @@
   "_doc": "Latest notable items. kind: article | blog | podcast | social | paper | official. Replaced daily by scripts/update.py (keeps most recent 60).",
   "items": [
     {
+      "date": "2026-12-30",
+      "kind": "social",
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "source": "Hacker News",
+      "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+      "models": [
+        "gemini-4-argon"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "social",
+      "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+      "source": "Hacker News",
+      "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+      "models": [
+        "claude-mythos-5-1"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "article",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "models": [
+        "gemini-4-argon"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "article",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "models": [
+        "gemini-4-hydrogen",
+        "gemini-4-carbon",
+        "gemini-4-argon"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "article",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "models": [
+        "gemini-4-argon"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "paper",
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "source": "arXiv cs.CR (LLM)",
+      "url": "https://arxiv.org/abs/2612.45073v1",
+      "models": [
+        "glm-5-3",
+        "deepseek-v4-1-flash",
+        "kimi-k3"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "kind": "social",
       "title": "Opus 5.6 beats GPT 6.3 Astra at Heroes 3",
@@ -564,55 +628,7 @@
         "gpt-6-astra",
         "gpt-6-2-astra"
       ]
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "article",
-      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-      "models": []
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "article",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "models": []
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "podcast",
-      "title": "Risky Business #862 — I love the smell of ARTEX in the morning",
-      "source": "Risky Business",
-      "url": "https://risky.biz/RB862/",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "Canada says AI-driven attack breached its export permit system (NEXCOL)",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown at DWP",
-      "source": "The Register",
-      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-      "models": []
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "article",
-      "title": "Docker Sandboxes flaw lets malicious AI agent kit updates steal developers' API keys (CVE-2026-136998)",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "models": []
     }
   ],
-  "updated": "2026-12-28T16:51+00:00"
+  "updated": "2026-12-30T14:28+00:00"
 }

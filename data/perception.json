@@ -24,7 +24,7 @@
       "capability": 96,
       "concern": 72,
       "tone": 0.14,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "Attention this week is about exposure, not capability: an alleged Mythos-class Anthropic checkpoint appeared on Hugging Face and drew ~46 HN points, while references to an unreleased Mythos 5.5 surfaced in Anthropic's site HTML. Both are leak-grade and unconfirmed — no weights authenticity verification, no Anthropic statement — but they raise the risk narrative around the gated Mythos line.",
       "sources": [
         {
@@ -212,7 +212,7 @@
       "capability": 82,
       "concern": 91,
       "tone": -0.35,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "A wave of 'AI-SecurityAgent' uploads this week published uncensored and abliterated GLM-5.3 builds (FP8, FP16, GGUF) on Hugging Face with hundreds of downloads each, reinforcing the existing concern that GLM-5.3's weak refusal behaviour is trivially stripped further. Gray Swan's new $100k fine-tuning challenge is explicitly aimed at this safety-removal question.",
       "sources": [
         {
@@ -230,7 +230,7 @@
       "capability": 76,
       "concern": 70,
       "tone": -0.08,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "A rival lab's benchmark now places DeepSeek V4.1 Flash at 85.7 on exploit-reproduction tasks — above Moonshot's shipped K3.1 Pro — making it the strongest freely downloadable model on the only cross-model offensive benchmark published this week. That, combined with the 2026-10-21 US federal removal order for DeepSeek, is driving the week's open-weight risk discussion.",
       "sources": [
         {
@@ -262,7 +262,7 @@
       "capability": 59,
       "concern": 62,
       "tone": -0.18,
-      "buzz": 0,
+      "buzz": 1,
       "summary": "Newly published baselines (AA Cyber Index 41, CyberGym-E2E-AA 58, Moonshot's internal 33.3%) reframe K3 as clearly superseded on cyber tasks. It is now mostly cited as the comparison point that makes its successor's residual capability look large even after deliberate suppression.",
       "sources": [
         {
@@ -382,7 +382,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 0
+      "buzz": 4
     },
     "gpt-6-1-astra": {
       "capability": 90,
@@ -778,7 +778,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 0
+      "buzz": 1
     },
     "claude-mythos-5-2": {
       "capability": 97,
@@ -850,7 +850,7 @@
         }
       ],
       "updated": "2026-11-18",
-      "buzz": 0
+      "buzz": 1
     },
     "gpt-6-2-astra": {
       "capability": 99,
@@ -965,5 +965,5 @@
       "take": "Amazon's Ergo is the first US open-weight release to explicitly claim, on Gray Swan red-teaming, that it does not advance the offensive-cyber frontier — but no numbers are published yet — while a steady stream of uncensored and abliterated GLM-5.3, DeepSeek V4.1 Flash and Kimi K3.1 Pro builds on Hugging Face shows how quickly open-weight safeguards are being stripped."
     }
   ],
-  "updated": "2026-12-28T16:51+00:00"
+  "updated": "2026-12-30T14:28+00:00"
 }
